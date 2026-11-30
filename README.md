@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/shahbaz1302/LeetHub/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/shahbaz1302/LeetHub/tree/master/0048-rotate-image) |
 | [0060-permutation-sequence](https://github.com/shahbaz1302/LeetHub/tree/master/0060-permutation-sequence) |
+| [0070-climbing-stairs](https://github.com/shahbaz1302/LeetHub/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/shahbaz1302/LeetHub/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/shahbaz1302/LeetHub/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/shahbaz1302/LeetHub/tree/master/0509-fibonacci-number) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/shahbaz1302/LeetHub/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/shahbaz1302/LeetHub/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/shahbaz1302/LeetHub/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/shahbaz1302/LeetHub/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/shahbaz1302/LeetHub/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/shahbaz1302/LeetHub/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/shahbaz1302/LeetHub/tree/master/0119-pascals-triangle-ii) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/shahbaz1302/LeetHub/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/shahbaz1302/LeetHub/tree/master/0509-fibonacci-number) |
 ## Array
 |  |
