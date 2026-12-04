@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/shahbaz1302/LeetHub/tree/master/0647-palindromic-substrings) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/shahbaz1302/LeetHub/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/shahbaz1302/LeetHub/tree/master/0907-sum-of-subarray-minimums) |
+| [0931-minimum-falling-path-sum](https://github.com/shahbaz1302/LeetHub/tree/master/0931-minimum-falling-path-sum) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/shahbaz1302/LeetHub/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/shahbaz1302/LeetHub/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/shahbaz1302/LeetHub/tree/master/1976-number-of-ways-to-arrive-at-destination) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/shahbaz1302/LeetHub/tree/master/0735-asteroid-collision) |
 | [0875-koko-eating-bananas](https://github.com/shahbaz1302/LeetHub/tree/master/0875-koko-eating-bananas) |
 | [0907-sum-of-subarray-minimums](https://github.com/shahbaz1302/LeetHub/tree/master/0907-sum-of-subarray-minimums) |
+| [0931-minimum-falling-path-sum](https://github.com/shahbaz1302/LeetHub/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/shahbaz1302/LeetHub/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/shahbaz1302/LeetHub/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/shahbaz1302/LeetHub/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/shahbaz1302/LeetHub/tree/master/0240-search-a-2d-matrix-ii) |
 | [0542-01-matrix](https://github.com/shahbaz1302/LeetHub/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/shahbaz1302/LeetHub/tree/master/0733-flood-fill) |
+| [0931-minimum-falling-path-sum](https://github.com/shahbaz1302/LeetHub/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/shahbaz1302/LeetHub/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/shahbaz1302/LeetHub/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/shahbaz1302/LeetHub/tree/master/1091-shortest-path-in-binary-matrix) |
